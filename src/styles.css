@@ -55,40 +55,29 @@ h1, h2, h3, h4, h5, h6 {
   isolation: isolate;
 }
 
-.weather-card {
-    height: 500px;
-    width: 900px;
+  .weather-card {
+    width: 800px;
+    display: grid;
+    grid-template-rows: 1fr 1fr 3fr;
     border: 2px solid red;
-    display: flex;
-    flex-direction: column;
   }
 
 .weather-card h1 {
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
     font-size: 2rem;
-    flex: 1 1 1;
+    flex: 1 1 auto;
 }
 
 .current-day {
-    border: 1px solid blue;
-    display: grid;
-    grid-template-columns: 1fr 2fr 1fr;
-    grid-template-rows: 1fr 1fr;
-    justify-content: space-evenly;
-    flex: 0 1 0;
+  display: flex;
+  justify-content: space-evenly;
 }
 
 .more-current-temp, .weather-conditions {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.weather-conditions {
-    grid-column-start: 2;
+    flex-direction: column;
 }
 
 .current-day h2 {
@@ -98,22 +87,9 @@ h1, h2, h3, h4, h5, h6 {
     align-self: center;
 }
 
-.current-day-icon-container img{
-    grid-area: 1/3/2/4;
-    justify-self: center;
-    align-self: center;
-}
-
-.current-day-icon-container p {
-    justify-self: center;
-    align-self: center;
-}
-
 .next-week-weather {
-  display: flex;
-  align-items: stretch;
-  flex: 1 1 0;
-  justify-content: space-evenly;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
 }
 
 .day-container {
@@ -121,9 +97,14 @@ h1, h2, h3, h4, h5, h6 {
   display: flex;
   flex-direction: column;
   align-items: center;
+  margin: 30px 3px 0 3px;
+  border: 1px solid black;
+  border-radius: 40px;
+  height: 150px;
+  font-size: 1.2rem;
 }
 
 .temps-container {
   display: flex;
-  gap: 15px;
+  gap: 7px;
 }
