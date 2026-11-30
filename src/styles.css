@@ -55,23 +55,24 @@ h1, h2, h3, h4, h5, h6 {
   isolation: isolate;
 }
 
-  .weather-card {
-    width: 800px;
-    display: grid;
-    grid-template-rows: 1fr 1fr 3fr;
-    border: 2px solid red;
-  }
+.weather-card {
+  max-width: 800px;
+  display: grid;
+  grid-template-rows: 1fr 1fr 3fr;
+  border: 2px solid red;
+}
 
 .weather-card h1 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 2rem;
-    flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  flex: 1 1 auto;
 }
 
 .current-day {
   display: flex;
+  flex: 1 1 auto;
   justify-content: space-evenly;
 }
 
