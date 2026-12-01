@@ -98,19 +98,25 @@ export function convertNextWeekTemps() {
         dayContainer.classList.add("day-container", "container");
         nextWeekWeatherContainer.appendChild(dayContainer);
         const dayName = document.createElement("p");
+        const dateLabel = document.createElement("p");
+        const tempsContainer = document.createElement("div");
+        tempsContainer.classList.add("temps-container", "container");
         const dayIcon = document.createElement("img");
         const maxTemp = document.createElement("p");
         const minTemp = document.createElement("p");
-        dayName.textContent = day.date;
+        const date = day.date;
+        const isoDate = parseISO(date);
+        dayName.textContent = format (new Date(isoDate), "eee");
+        dateLabel.textContent = format (new Date (isoDate), "MMM d");
         if (isFahrenheit === false) {
             maxTemp.textContent = `${toCelsius(day.tempMax)}°C`;
             minTemp.textContent = `${toCelsius(day.tempMin)}°C`;
         } else {
-            maxTemp.textContent = `${day.tempMax}°`;
-            minTemp.textContent = `${day.tempMin}°`;
+            maxTemp.textContent = `${day.tempMax}°F`;
+            minTemp.textContent = `${day.tempMin}°F`;
         }
-        
-        dayContainer.append(dayName, dayIcon, maxTemp, minTemp);
+        tempsContainer.append(maxTemp, minTemp);
+        dayContainer.append(dayName, dateLabel, dayIcon, tempsContainer);
     })};
 
 tempConvertButton.addEventListener("click", () => {
