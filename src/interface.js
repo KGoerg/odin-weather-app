@@ -3,48 +3,32 @@ import { format, parseISO } from "date-fns";
 
 //Weather Card Container
 const weatherContainer = document.querySelector(".weather-card");
-weatherContainer.classList.add("weather-card", "container");
+// weatherContainer.classList.add("weather-card", "container");
 
 //Location Header
-const weatherCardLocation = document.createElement("h1");
+const weatherCardLocation = document.querySelector(".location-header");
 
 //Current Day's Weather Info
-const currentDayContainer = document.createElement("div");
-currentDayContainer.classList.add("current-day", "container");
+const currentDayContainer = document.querySelector(".current-day");
 
-const currentDayTemp = document.createElement("h2");
+const currentDayTemp = document.querySelector(".current-day-temp");
 
-const moreCurrentTempInfoContainer = document.createElement("div");
-moreCurrentTempInfoContainer.classList.add("more-current-temp", "container");
-const feelsLike = document.createElement("p");
-const currentDayHigh = document.createElement("p");
-const currentDayLow = document.createElement("p");
+const moreCurrentTempInfoContainer = document.querySelector(".more-current-temp");
+const feelsLike = document.querySelector(".feels-like");
+const currentDayHigh = document.querySelector(".current-day-high");
+const currentDayLow = document.querySelector(".current-day-low");
 
-const additionalWeatherConditionsContainer = document.createElement("div");
-additionalWeatherConditionsContainer.classList.add("weather-conditions", "container");
-const currentDayRainChance = document.createElement("p");
-const currentDayHumidity = document.createElement("p");
-const currentDayWindSpeed = document.createElement("p");
+const additionalWeatherConditionsContainer = document.querySelector(".weather-conditions");
+const currentDayRainChance = document.querySelector(".current-day-rain-chance");
+const currentDayHumidity = document.querySelector(".current-day-humidity");
+const currentDayWindSpeed = document.querySelector(".current-day-wind-speed");
 
-const currentDayIconContainer = document.createElement("div");
-currentDayIconContainer.classList.add("current-day-icon-container", "container");
-const currentDayIcon = document.createElement("img");
-const currentDayCondition = document.createElement("p");
+const currentDayIconContainer = document.querySelector(".current-day-icon-container");
+const currentDayIcon = document.querySelector(".current-weather-image");
+const currentDayCondition = document.querySelector(".current-day-condition");
 
 //Next Week's Weather Info
-const nextWeekWeatherContainer = document.createElement("div");
-nextWeekWeatherContainer.classList.add("next-week-weather", "container");
-
-//Appends
-weatherContainer.append(weatherCardLocation, currentDayContainer, nextWeekWeatherContainer);
-
-currentDayContainer.append(currentDayTemp, moreCurrentTempInfoContainer, additionalWeatherConditionsContainer, currentDayIconContainer);
-
-moreCurrentTempInfoContainer.append(feelsLike, currentDayHigh, currentDayLow);
-
-additionalWeatherConditionsContainer.append(currentDayRainChance, currentDayHumidity, currentDayWindSpeed);
-
-currentDayIconContainer.append(currentDayIcon, currentDayCondition);
+const nextWeekWeatherContainer = document.querySelector(".next-week-weather");
 
 //Populate Weather
 const toCelsius = (fahrenheit) => Math.round((fahrenheit - 32) * 5 / 9);
