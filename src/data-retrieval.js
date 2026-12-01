@@ -48,7 +48,7 @@ export async function getWeather() {
 function extractCurrentDayData() {
     currentDayData = {
         currentConditions: weatherData.currentConditions.conditions,
-        currentFeelsLike: weatherData.currentConditions.feelslike,
+        currentFeelsLike: Math.round(weatherData.currentConditions.feelslike),
         currentHumidity: Math.round(weatherData.currentConditions.humidity),
         currentTemp: Math.round(weatherData.currentConditions.temp),
         currentPrecipProb: weatherData.currentConditions.precipprob,
