@@ -12,12 +12,15 @@
     </div>
     <form class="location-input" action="" method="get">
         <label for="location">Enter a location to get started:</label>
-        <input type="text" name="location" id="location" placeholder="Los Angeles, CA">
-        <button type="submit">Search</button>
+        <div class="search-bar">
+            <input type="text" name="location" id="location" placeholder="Los Angeles, CA">
+            <button type="submit">Search</button>
+        </div>
     </form>
 
     <div class="weather-card container">
         <h1 class="location-header"></h1>
+        <!-- <p class="today-date"></p> -->
         <div class="current-day container">
             <h2 class="current-day-temp"></h2>
             <div class="more-current-temp container">
@@ -36,7 +39,6 @@
             </div>
         </div>
         <div class="next-week-weather container"></div>
-
     </div>
 </body>
 </html>
