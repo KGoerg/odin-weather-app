@@ -59,6 +59,7 @@ body {
   min-height: 100vh;
   background: #00d4ff;
   background: linear-gradient(180deg, rgba(0, 212, 255, 1) 0%, rgba(201, 173, 161, 1) 50%, rgba(234, 224, 204, 1) 100%);
+  color: #36383b;
 }
 
 .header {
@@ -119,13 +120,15 @@ input {
   flex: 1 1 auto;
   justify-content: space-evenly;
   background-color: #FAFAFA;
-  border-radius: 50px;
+  border-radius: 30px;
 }
 
 .more-current-temp, .weather-conditions, .current-day-icon-container {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    border-left: 1px solid rgba(201, 173, 161, .5);
+    padding-left: 50px;
 }
 
 .current-day h2 {
