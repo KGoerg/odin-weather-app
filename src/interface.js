@@ -41,12 +41,31 @@ let isFahrenheit = true;
 export function populateWeatherInfo() {
     weatherCardLocation.textContent = weatherData.resolvedAddress;
     currentDayTemp.textContent = `${currentDayData.currentTemp}°F`;
-    feelsLike.textContent = `Feels Like: ${currentDayData.currentFeelsLike}°F`;
-    currentDayHigh.textContent = `High: ${currentDayData.currentMaxTemp}°F`;
-    currentDayLow.textContent = `Low: ${currentDayData.currentMinTemp}°F`;
-    currentDayRainChance.textContent = `Chance of Rain: ${currentDayData.currentPrecipProb}%`;
-    currentDayHumidity.textContent = `Humidity: ${currentDayData.currentHumidity}%`;
-    currentDayWindSpeed.textContent = `Wind Speed: ${currentDayData.currentWindSpeed} mph`;
+
+    const feelsLikeNode = document.createElement("span");
+    feelsLikeNode.textContent = ` ${currentDayData.currentFeelsLike}°F`;
+    feelsLike.appendChild(feelsLikeNode);
+
+    const currentDayHighNode = document.createElement("span");
+    currentDayHighNode.textContent = ` ${currentDayData.currentMaxTemp}°F`;
+    currentDayHigh.appendChild(currentDayHighNode);
+
+    const currentDayLowNode = document.createElement("span");
+    currentDayLowNode.textContent = ` ${currentDayData.currentMinTemp}°F`;
+    currentDayLow.appendChild(currentDayLowNode);
+
+    const currentDayRainChanceNode = document.createElement("span");
+    currentDayRainChanceNode.textContent = ` ${currentDayData.currentPrecipProb}%`;
+    currentDayRainChance.appendChild(currentDayRainChanceNode);
+
+    const currentDayHumidityNode = document.createElement("span");
+    currentDayHumidityNode.textContent = ` ${currentDayData.currentHumidity}%`;
+    currentDayHumidity.appendChild(currentDayHumidityNode);
+
+    const currentDayWindSpeedNode = document.createElement("span");
+    currentDayWindSpeedNode.textContent = ` ${currentDayData.currentWindSpeed} mph`;
+    currentDayWindSpeed.appendChild(currentDayWindSpeedNode);
+
     currentDayCondition.textContent = currentDayData.currentConditions;
 
     nextWeekWeatherContainer.replaceChildren();
