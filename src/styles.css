@@ -99,7 +99,7 @@ input {
   min-height: 600px;
   max-height: 800px;
   display: grid;
-  grid-template-rows: 1fr 1fr 3fr;
+  grid-template-rows: 100px 200px 1fr;
   border-radius: 50px;
   padding: 20px;
   margin: auto;
@@ -124,9 +124,16 @@ input {
   justify-content: space-evenly;
   background-color: #FAFAFA;
   border-radius: 30px;
+  justify-self: stretch;
+  align-items: center;
 }
 
-.more-current-temp, .weather-conditions, .current-day-icon-container {
+.more-current-temp {
+  display: flex;
+  flex-direction: column;
+}
+
+.weather-conditions, .current-day-icon-container {
     display: flex;
     flex-direction: column;
     justify-content: center;
