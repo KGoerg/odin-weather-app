@@ -63,15 +63,10 @@ body {
 }
 
 .header {
-  display: flex;
-  justify-content: space-between;
   gap: 100px;
   padding: 20px 50px 20px 50px;
   color: #FAFAFA;
-}
-
-.header h1 {
-  font-size: 2.8rem;
+  font-size: 1.5rem;
   width: 500px;
 }
 
@@ -105,6 +100,12 @@ input {
   padding: 20px;
   margin: auto;
   background-color: rgba(248, 248, 248, 0.486);
+}
+
+.weather-card-header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
 }
 
 .weather-card h1 {

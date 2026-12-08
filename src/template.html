@@ -8,7 +8,6 @@
 <body>
     <div class="header">
         <h1>Weather Cat</h1>
-        <button class="temp-convert">Temp Convert</button>
     </div>
     <form class="location-input" action="" method="get">
         <label for="location">Enter a location to get started:</label>
@@ -19,7 +18,10 @@
     </form>
 
     <div class="weather-card container">
-        <h1 class="location-header"></h1>
+        <div class="weather-card-header">
+            <h1 class="location-header"></h1>
+            <button class="temp-convert">Temp Convert</button>
+        </div>
         <!-- <p class="today-date"></p> -->
         <div class="current-day container">
             <h2 class="current-day-temp"></h2>
@@ -39,6 +41,7 @@
             </div>
         </div>
         <div class="next-week-weather container"></div>
+        <p class="attribution">Powered by <a href="https://www.visualcrossing.com/">Visual Crossing Weather</a></p>
     </div>
 </body>
 </html>
