@@ -60,19 +60,20 @@ function extractCurrentDayData() {
 }
 
 class Day {
-    constructor(date, conditions, precipProb, tempMin, tempMax) {
+    constructor(date, conditions, precipProb, tempMin, tempMax, icon) {
         this.date = date;
         this.conditions = conditions;
         this.precipProb = Math.round(precipProb);
         this.tempMin = Math.round(tempMin);
         this.tempMax = Math.round(tempMax);
+        this.icon = icon;
     }
 }
 
 function getNextWeeksWeatherData() {
     const nextWeek = weatherData.days;
     nextWeek.forEach(day => {
-        nextWeekWeatherDataArray.push(new Day(day.datetime, day.conditions, day.precipprob, day.tempmin, day.tempmax));
+        nextWeekWeatherDataArray.push(new Day(day.datetime, day.conditions, day.precipprob, day.tempmin, day.tempmax, day.icon));
     })
     console.log(nextWeekWeatherDataArray);
 };
