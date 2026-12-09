@@ -99,11 +99,13 @@ input {
   min-height: 600px;
   max-height: 800px;
   display: grid;
-  grid-template-rows: 100px 200px 1fr;
+  grid-template-rows: 100px 150px 1fr;
   border-radius: 50px;
   padding: 20px;
   margin: auto;
   background-color: rgba(248, 248, 248, 0.486);
+  border: 2px solid #FAFAFA;
+  color: rgb(31, 31, 77);
 }
 
 .weather-card-header {
