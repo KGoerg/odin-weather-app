@@ -63,7 +63,25 @@ body {
 }
 
 button {
+  color: rgb(31, 31, 77);
   border-radius: 15px;
+  border: 2px solid #FAFAFA;
+  background: rgba(234, 224, 204);
+}
+
+button:hover {
+  background: rgb(238, 213, 202);
+  color: rgb(31, 31, 77);;
+  cursor: pointer;
+}
+
+button:active {
+  background: rgba(201, 173, 161);
+}
+
+button[type="submit"] {
+  width: 70px;
+  height: 30px;
 }
 
 .header {
@@ -98,6 +116,7 @@ input {
   gap: 5px;
   margin: 15px 0 30px 0;
   justify-content: center;
+  align-items: center;
 }
 
 .weather-card {
