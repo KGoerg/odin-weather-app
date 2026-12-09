@@ -95,12 +95,14 @@ export function populateWeatherInfo() {
 
 export function convertCurrentDayValues() {
     if (isFahrenheit === false) {
+        tempConvertButton.textContent = "Toggle °F";
         currentDayTemp.textContent = `${toCelsius(currentDayData.currentTemp)}°C`;
         feelsLike.textContent = `Feels Like: ${toCelsius(currentDayData.currentFeelsLike)}°C`;
         currentDayHigh.textContent = `High: ${toCelsius(currentDayData.currentMaxTemp)}°C`;
         currentDayLow.textContent = `Low: ${toCelsius(currentDayData.currentMinTemp)}°C`;
         currentDayWindSpeed.textContent = `Wind Speed: ${toKPH(currentDayData.currentWindSpeed)} kph`;
     } else {
+        tempConvertButton.textContent = "Toggle °C";
         currentDayTemp.textContent = `${currentDayData.currentTemp}°F`;
         feelsLike.textContent = `Feels Like: ${currentDayData.currentFeelsLike}°F`;
         currentDayHigh.textContent = `High: ${currentDayData.currentMaxTemp}°F`;
