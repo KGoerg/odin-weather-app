@@ -173,8 +173,10 @@ input {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  border-left: 1px solid rgba(201, 173, 161, .5);
-  padding-left: 20px;
+  padding: 10px;
+  max-width: 300px;
+  min-width: auto;
+  height: 72px;
 }
 
 .current-day h2 {
