@@ -68,8 +68,6 @@ export function populateWeatherInfo() {
 
     currentDayCondition.textContent = currentDayData.currentConditions;
 
-    nextWeekWeatherContainer.replaceChildren();
-
     nextWeekWeatherDataArray.forEach(day => {
         const dayContainer = document.createElement("div");
         dayContainer.classList.add("day-container", "container");
