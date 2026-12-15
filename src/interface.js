@@ -1,5 +1,6 @@
 import { weatherData, currentDayData, nextWeekWeatherDataArray } from "./data-retrieval.js";
 import { format, parseISO } from "date-fns";
+import { importIcons } from "./icons.js";
 
 //Weather Card Container
 const weatherContainer = document.querySelector(".weather-card");
@@ -69,6 +70,8 @@ export function populateWeatherInfo() {
 
     currentDayWindSpeedNode.textContent = ` ${currentDayData.currentWindSpeed} mph`;
     currentDayWindSpeed.appendChild(currentDayWindSpeedNode);
+
+    importIcons(currentDayData.currentIconAddress, currentDayIconContainer, currentDayData.currentConditions, 100, 100);
 
     currentDayCondition.textContent = currentDayData.currentConditions;
 
