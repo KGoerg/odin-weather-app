@@ -56,6 +56,7 @@ function extractCurrentDayData() {
         currentMaxTemp: Math.round(weatherData.days[0].tempmax),
         currentMinTemp: Math.round(weatherData.days[0].tempmin),
         currentAddress: weatherData.resolvedAddress,
+        currentIconAddress: weatherData.currentConditions.icon,
     };
 }
 
