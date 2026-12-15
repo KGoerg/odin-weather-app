@@ -87,7 +87,7 @@ export function populateWeatherInfo() {
         dateLabel.textContent = format (new Date (isoDate), "MMM d");
         const tempsContainer = document.createElement("div");
         tempsContainer.classList.add("temps-container", "container");
-        const dayIcon = document.createElement("img");
+        const dayIcon = document.createElement("div");
         const maxTemp = document.createElement("p");
         maxTemp.textContent = `${day.tempMax}°F`;
         const minTemp = document.createElement("p");
@@ -95,6 +95,8 @@ export function populateWeatherInfo() {
 
         tempsContainer.append(maxTemp, minTemp);
         dayContainer.append(dayName, dateLabel, dayIcon, tempsContainer);
+
+        importIcons(day.icon, dayIcon, day.conditions, 50, 50);
     })
 }
 
