@@ -49,6 +49,8 @@ const toKPH = (mph) => Math.round((mph *1.609344));
 const tempConvertButton = document.querySelector(".temp-convert");
 let isFahrenheit = true;
 
+//Adds text content to spans for weather information and appends them to the <p>  tag, then imports the corresponding icon for the day.
+
 export function populateCurrentDayWeather() {
     weatherCardLocation.textContent = weatherData.resolvedAddress;
     currentDayTemp.textContent = `${currentDayData.currentTemp}°F`;
@@ -104,14 +106,14 @@ export function populateNextWeekWeather() {
 
 export function convertCurrentDayValues() {
     if (isFahrenheit === false) {
-        tempConvertButton.textContent = "Toggle °F";
+        // tempConvertButton.textContent = "Toggle °F";
         currentDayTemp.textContent = `${toCelsius(currentDayData.currentTemp)}°C`;
         feelsLike.textContent = `Feels Like: ${toCelsius(currentDayData.currentFeelsLike)}°C`;
         currentDayHigh.textContent = `High: ${toCelsius(currentDayData.currentMaxTemp)}°C`;
         currentDayLow.textContent = `Low: ${toCelsius(currentDayData.currentMinTemp)}°C`;
         currentDayWindSpeed.textContent = `Wind Speed: ${toKPH(currentDayData.currentWindSpeed)} kph`;
     } else {
-        tempConvertButton.textContent = "Toggle °C";
+        // tempConvertButton.textContent = "Toggle °C";
         currentDayTemp.textContent = `${currentDayData.currentTemp}°F`;
         feelsLike.textContent = `Feels Like: ${currentDayData.currentFeelsLike}°F`;
         currentDayHigh.textContent = `High: ${currentDayData.currentMaxTemp}°F`;
@@ -151,6 +153,11 @@ export function convertNextWeekTemps() {
 
 tempConvertButton.addEventListener("click", () => {
     isFahrenheit = !isFahrenheit;
+    if (isFahrenheit === false) {
+        tempConvertButton.textContent = "Toggle °F";
+        } else {
+        tempConvertButton.textContent = "Toggle °C";
+    };
     convertCurrentDayValues();
     convertNextWeekTemps();
 });
