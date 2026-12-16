@@ -49,7 +49,7 @@ const toKPH = (mph) => Math.round((mph *1.609344));
 const tempConvertButton = document.querySelector(".temp-convert");
 let isFahrenheit = true;
 
-export function populateWeatherInfo() {
+export function populateCurrentDayWeather() {
     weatherCardLocation.textContent = weatherData.resolvedAddress;
     currentDayTemp.textContent = `${currentDayData.currentTemp}°F`;
 
@@ -74,7 +74,9 @@ export function populateWeatherInfo() {
     importIcons(currentDayData.currentIconAddress, currentDayIconContainer, currentDayData.currentConditions, 100, 100);
 
     currentDayCondition.textContent = currentDayData.currentConditions;
+}
 
+export function populateNextWeekWeather() {
     nextWeekWeatherDataArray.forEach(day => {
         const dayContainer = document.createElement("div");
         dayContainer.classList.add("day-container", "container");
@@ -98,7 +100,7 @@ export function populateWeatherInfo() {
 
         importIcons(day.icon, dayIcon, day.conditions, 50, 50);
     })
-}
+};
 
 export function convertCurrentDayValues() {
     if (isFahrenheit === false) {

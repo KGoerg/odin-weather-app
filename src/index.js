@@ -1,6 +1,5 @@
 import "./styles.css";
 import { getDefaultWeather, locationForm, locationInput, getLocation, getWeather, weatherData } from "./data-retrieval.js";
-import { populateWeatherInfo } from "./interface.js";
 import {loadDefaultWeatherCard} from "./default-weather-card-gen.js";
 
 loadDefaultWeatherCard();

@@ -1,4 +1,4 @@
-import { populateWeatherInfo, convertCurrentDayValues, convertNextWeekTemps} from "./interface.js";
+import { populateCurrentDayWeather, populateNextWeekWeather, convertCurrentDayValues, convertNextWeekTemps} from "./interface.js";
 
 let location = "";
 export let weatherData;
@@ -35,7 +35,8 @@ export async function getWeather() {
         emptyNextWeeksWeatherArray();
         extractCurrentDayData();
         getNextWeeksWeatherData();
-        populateWeatherInfo();
+        populateCurrentDayWeather();
+        populateNextWeekWeather();
         convertCurrentDayValues();
         convertNextWeekTemps();
         console.log(currentDayData);
