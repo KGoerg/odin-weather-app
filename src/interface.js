@@ -106,19 +106,17 @@ export function populateNextWeekWeather() {
 
 export function convertCurrentDayValues() {
     if (isFahrenheit === false) {
-        // tempConvertButton.textContent = "Toggle °F";
         currentDayTemp.textContent = `${toCelsius(currentDayData.currentTemp)}°C`;
-        feelsLike.textContent = `Feels Like: ${toCelsius(currentDayData.currentFeelsLike)}°C`;
-        currentDayHigh.textContent = `High: ${toCelsius(currentDayData.currentMaxTemp)}°C`;
-        currentDayLow.textContent = `Low: ${toCelsius(currentDayData.currentMinTemp)}°C`;
-        currentDayWindSpeed.textContent = `Wind Speed: ${toKPH(currentDayData.currentWindSpeed)} kph`;
+        feelsLikeNode.textContent = ` ${toCelsius(currentDayData.currentFeelsLike)}°C`;
+        currentDayHighNode.textContent = ` ${toCelsius(currentDayData.currentMaxTemp)}°C`;
+        currentDayLowNode.textContent = ` ${toCelsius(currentDayData.currentMinTemp)}°C`;
+        currentDayWindSpeedNode.textContent = ` ${toKPH(currentDayData.currentWindSpeed)} kph`;
     } else {
-        // tempConvertButton.textContent = "Toggle °C";
         currentDayTemp.textContent = `${currentDayData.currentTemp}°F`;
-        feelsLike.textContent = `Feels Like: ${currentDayData.currentFeelsLike}°F`;
-        currentDayHigh.textContent = `High: ${currentDayData.currentMaxTemp}°F`;
-        currentDayLow.textContent = `Low: ${currentDayData.currentMinTemp}°F`;
-        currentDayWindSpeed.textContent = `Wind Speed: ${currentDayData.currentWindSpeed} mph`;
+        feelsLikeNode.textContent = ` ${currentDayData.currentFeelsLike}°F`;
+        currentDayHighNode.textContent = ` ${currentDayData.currentMaxTemp}°F`;
+        currentDayLowNode.textContent = ` ${currentDayData.currentMinTemp}°F`;
+        currentDayWindSpeedNode.textContent = ` ${currentDayData.currentWindSpeed} mph`;
     }
 };
 
