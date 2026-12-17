@@ -175,8 +175,12 @@ input {
   justify-content: center;
   padding: 10px;
   max-width: 300px;
-  min-width: auto;
+  min-width: 115p;
   height: 72px;
+}
+
+.current-day-icon-container {
+  text-align: center;
 }
 
 .current-day h2 {
