@@ -73,7 +73,7 @@ export function populateCurrentDayWeather() {
     currentDayWindSpeedNode.textContent = ` ${currentDayData.currentWindSpeed} mph`;
     currentDayWindSpeed.appendChild(currentDayWindSpeedNode);
 
-    importIcons(currentDayData.currentIconAddress, currentDayIconContainer, currentDayData.currentConditions, 100, 100);
+    importIcons(currentDayData.currentIconAddress, currentDayIconContainer, currentDayData.currentConditions, 70, 70);
 
     currentDayCondition.textContent = currentDayData.currentConditions;
 }
@@ -98,7 +98,7 @@ export function updateCurrentDayWeather() {
 
     currentDayIconContainer.removeChild(icon);
 
-    importIcons(currentDayData.currentIconAddress, currentDayIconContainer, currentDayData.currentConditions, 100, 100);
+    importIcons(currentDayData.currentIconAddress, currentDayIconContainer, currentDayData.currentConditions, 70, 70);
 
     currentDayCondition.textContent = currentDayData.currentConditions;
 }
