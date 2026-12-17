@@ -78,6 +78,32 @@ export function populateCurrentDayWeather() {
     currentDayCondition.textContent = currentDayData.currentConditions;
 }
 
+export function updateCurrentDayWeather() {
+    weatherCardLocation.textContent = weatherData.resolvedAddress;
+    currentDayTemp.textContent = `${currentDayData.currentTemp}°F`;
+
+    feelsLikeNode.textContent = ` ${currentDayData.currentFeelsLike}°F`;
+
+    currentDayHighNode.textContent = ` ${currentDayData.currentMaxTemp}°F`;
+
+    currentDayLowNode.textContent = ` ${currentDayData.currentMinTemp}°F`;
+
+    currentDayRainChanceNode.textContent = ` ${currentDayData.currentPrecipProb}%`;
+
+    currentDayHumidityNode.textContent = ` ${currentDayData.currentHumidity}%`;
+
+    currentDayWindSpeedNode.textContent = ` ${currentDayData.currentWindSpeed} mph`;
+
+    const icon = document.querySelector(".icon");
+
+    currentDayIconContainer.removeChild(icon);
+
+    console.log(currentDayIconContainer.children.length);
+    importIcons(currentDayData.currentIconAddress, currentDayIconContainer, currentDayData.currentConditions, 100, 100);
+
+    currentDayCondition.textContent = currentDayData.currentConditions;
+}
+
 export function populateNextWeekWeather() {
     nextWeekWeatherDataArray.forEach(day => {
         const dayContainer = document.createElement("div");
