@@ -98,7 +98,6 @@ export function updateCurrentDayWeather() {
 
     currentDayIconContainer.removeChild(icon);
 
-    console.log(currentDayIconContainer.children.length);
     importIcons(currentDayData.currentIconAddress, currentDayIconContainer, currentDayData.currentConditions, 100, 100);
 
     currentDayCondition.textContent = currentDayData.currentConditions;
@@ -157,7 +156,7 @@ export function convertNextWeekTemps() {
         const dateLabel = document.createElement("p");
         const tempsContainer = document.createElement("div");
         tempsContainer.classList.add("temps-container", "container");
-        const dayIcon = document.createElement("img");
+        const dayIcon = document.createElement("div");
         const maxTemp = document.createElement("p");
         const minTemp = document.createElement("p");
         const date = day.date;
@@ -173,6 +172,8 @@ export function convertNextWeekTemps() {
         }
         tempsContainer.append(maxTemp, minTemp);
         dayContainer.append(dayName, dateLabel, dayIcon, tempsContainer);
+
+        importIcons(day.icon, dayIcon, day.conditions, 50, 50);
     })};
 
 tempConvertButton.addEventListener("click", () => {
