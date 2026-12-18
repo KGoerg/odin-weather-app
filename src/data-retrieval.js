@@ -42,7 +42,8 @@ export async function getWeather() {
         console.log(currentDayData);
         console.log(currentDayData.currentConditions);
     } catch (error) {
-        alert(error);
+        console.log(error);
+        alert("Location not found. Please try again.");
     }
 }
 
