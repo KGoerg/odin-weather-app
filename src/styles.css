@@ -214,6 +214,10 @@ input {
   gap: 7px;
 }
 
+.temps-container > p:first-child {
+  color: black;
+}
+
 .attribution {
  text-align: center;
   margin: 10px;
