@@ -23,7 +23,7 @@ export async function getDefaultWeather() {
         console.log(currentDayData);
         console.log(currentDayData.currentConditions);
     } catch (error) {
-        alert(error);
+        console.log(error);
     }
 }
 
